@@ -1,0 +1,22 @@
+features/model/bedrock/client.go
+  s_c4ba68353c015f::t_1aa18b4283381b 1929-1931,1936
+  s_c4ba68353c015f::t_b25ee9940c3fb6 1937-1938
+features/model/bedrock/client_usage_test.go
+  s_c4ba68353c015f::t_0ed21b2fd3d20f 331-352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "885a53a1d54e1533b5093955d3bc78d7be5c38de",
+  "prompts": {},
+  "sessions": {
+    "s_c4ba68353c015f": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "bc-72e0b4ec-7033-5ae4-95d3-c4fb7aab59ae",
+        "model": "default"
+      },
+      "human_author": "Neenu Ann Varghese <neenuavarghese@gmail.com>"
+    }
+  }
+}
